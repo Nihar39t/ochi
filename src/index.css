@@ -1,5 +1,6 @@
 @import "tailwindcss";
 
+/* Reset */
 * {
   box-sizing: border-box;
 }
@@ -12,8 +13,29 @@ body {
   min-height: 100%;
   background-color: #004D43;
   overflow-x: hidden;
+  scroll-behavior: smooth;
 }
 
+/* Container */
 [data-scroll-container] {
   min-height: 100vh;
+}
+
+/* 🔥 Responsive helpers */
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+@media (min-width: 640px) {
+  .container {
+    padding: 0 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    padding: 0 5rem;
+  }
 }

@@ -21,17 +21,17 @@ function App() {
       locoRef.current = new LocomotiveScroll({
         el: scrollRef.current,
         smooth: true,
-        lerp: 0.08, // smoothness (lower = smoother)
-        multiplier: 1, // scroll speed
+        lerp: 0.08,
+        multiplier: 1,
         class: "is-reveal",
       });
 
-      // 🔥 update after images/content load
+      // update after load
       setTimeout(() => {
         locoRef.current.update();
       }, 800);
 
-      // 🔥 optional: expose scroll globally (for navbar)
+      // make globally available (for Navbar)
       window.locoScroll = locoRef.current;
 
       return () => {
@@ -53,31 +53,32 @@ function App() {
         >
           <Navbar />
 
-          <section data-scroll-section>
+          {/* ✅ Add IDs for navigation */}
+          <section id="home" data-scroll-section>
             <LandingPage />
           </section>
 
-          <section data-scroll-section>
+          <section id="marquee" data-scroll-section>
             <Marquee />
           </section>
 
-          <section data-scroll-section>
+          <section id="about" data-scroll-section>
             <About />
           </section>
 
-          <section data-scroll-section>
+          <section id="eyes" data-scroll-section>
             <Eyes />
           </section>
 
-          <section data-scroll-section>
+          <section id="featured" data-scroll-section>
             <Featured />
           </section>
 
-          <section data-scroll-section>
+          <section id="cards" data-scroll-section>
             <Cards />
           </section>
 
-          <section data-scroll-section>
+          <section id="footer" data-scroll-section>
             <Footer />
           </section>
 

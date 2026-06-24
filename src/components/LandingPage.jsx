@@ -8,7 +8,7 @@ function LandingPage() {
       data-scroll
       data-scroll-section
       data-scroll-speed="-0.1"
-      className="w-full min-h-screen bg-[#F5F5F0] text-black pt-1"
+      className="w-full h-screen bg-[#F5F5F0] text-black pt-1"
     >
 
       {/* Main Heading */}
@@ -18,6 +18,7 @@ function LandingPage() {
             <div key={index} className="masker">
               <div className="w-fit flex items-end overflow-hidden">
 
+                {/* Green block */}
                 {index === 1 && (
                   <motion.div
                     initial={{ width: 0 }}
@@ -27,10 +28,9 @@ function LandingPage() {
                   />
                 )}
 
-                <h1 className="pt-[1vw] uppercase text-[8vw] leading-[.9] font-[Oswald] font-bold tracking-tight">
+                <h1 className="pt-[1vw] uppercase text-[8vw] leading-[.9] font-[Oswald] font-bold tracking-tight text-black">
                   {item}
                 </h1>
-
               </div>
             </div>
           );
@@ -56,8 +56,11 @@ function LandingPage() {
 
           {/* TEXT BUTTON */}
           <button className="group relative overflow-hidden px-6 py-2 border border-zinc-500 text-xs uppercase rounded-full">
-            <span className="absolute inset-0 bg-[#CDEA68] transform translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]"></span>
 
+            {/* WAVE */}
+            <span className="absolute inset-0 bg-[#CDEA68] transform translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform"></span>
+
+            {/* TEXT */}
             <span className="relative z-10 group-hover:text-black transition-colors duration-300">
               Start the Project
             </span>
@@ -65,14 +68,18 @@ function LandingPage() {
 
           {/* ICON BUTTON */}
           <button className="group relative overflow-hidden w-10 h-10 flex items-center justify-center border border-zinc-500 rounded-full">
-            <span className="absolute inset-0 bg-[#CDEA68] transform translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)]"></span>
 
+            {/* WAVE */}
+            <span className="absolute inset-0 bg-[#CDEA68] transform translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform"></span>
+
+            {/* ICON */}
             <span className="relative z-10 rotate-[45deg] group-hover:text-black transition-colors duration-300">
               <FaArrowUpLong />
             </span>
           </button>
 
         </div>
+
       </div>
 
     </div>
